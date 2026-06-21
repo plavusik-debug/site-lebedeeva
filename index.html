@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Персональный сайт студента | Э.А. Лебедева</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a class="logo" href="#home">Э.А. Лебедева</a>
+      <button class="menu-btn" aria-label="Открыть меню">☰</button>
+      <div class="nav-links">
+        <a href="#about">Обо мне</a>
+        <a href="#site">О сайте</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#resources">Ресурсы</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-text">
+        <p class="eyebrow">Самопрезентация педагога в цифровой среде</p>
+        <h1>Персональный сайт студента</h1>
+        <p class="lead">Сайт создан как цифровое портфолио будущего педагога начального образования. Здесь представлены сведения о студенте, учебные материалы, профессиональные интересы и цифровые образовательные ресурсы.</p>
+        <div class="hero-tags">
+          <span>группа: ППОбд-2402а</span>
+          <span>автор: Э.А. Лебедева</span>
+        </div>
+        <a class="button" href="#portfolio">Смотреть портфолио</a>
+      </div>
+      <div class="hero-card" aria-label="Иллюстрация цифровой образовательной среды">
+        <div class="screen">
+          <div class="screen-top"></div>
+          <div class="chart"></div>
+          <div class="line long"></div>
+          <div class="line"></div>
+          <div class="line short"></div>
+        </div>
+        <div class="desk">
+          <div class="book"></div>
+          <div class="cup"></div>
+          <div class="plant"><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Раздел 1</p>
+        <h2>О студенте</h2>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h3>Краткая информация</h3>
+          <p>Э.А. Лебедева — студентка направления подготовки, связанного с психолого-педагогическим образованием. Профессиональный интерес связан с развитием младших школьников, организацией учебной деятельности и применением цифровых инструментов в образовательном процессе.</p>
+        </div>
+        <div class="card accent">
+          <h3>Профессиональная цель</h3>
+          <p>Развивать компетенции современного педагога: умение проектировать урок, использовать цифровые образовательные ресурсы, поддерживать мотивацию обучающихся и выстраивать доброжелательное взаимодействие.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="site" class="section pale">
+      <div class="section-head">
+        <p class="eyebrow">Раздел 2</p>
+        <h2>Концепция сайта</h2>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="audience">Потребители информации</button>
+        <button class="tab" data-tab="structure">Структура</button>
+        <button class="tab" data-tab="materials">Материалы</button>
+      </div>
+      <div class="tab-content active" id="audience">
+        <p>Сайт предназначен для преподавателя, одногруппников, будущих коллег, обучающихся и родителей. Он помогает представить учебные достижения, профессиональные интересы и готовность студента к работе в цифровой образовательной среде.</p>
+      </div>
+      <div class="tab-content" id="structure">
+        <p>Структура сайта включает главную страницу, раздел «О студенте», концепцию сайта, портфолио работ, подборку цифровых образовательных ресурсов и контакты для обратной связи.</p>
+      </div>
+      <div class="tab-content" id="materials">
+        <p>На сайте можно размещать презентации, интерактивные тренажёры, методические разработки, ссылки на электронные библиотеки, творческие работы, видеоматериалы и результаты самодиагностики профессионально важных качеств.</p>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Раздел 3</p>
+        <h2>Портфолио учебных работ</h2>
+      </div>
+      <div class="grid three">
+        <article class="work-card">
+          <span class="icon">01</span>
+          <h3>Интерактивные презентации</h3>
+          <p>Материалы по темам профессионального саморазвития педагога и цифровизации образования.</p>
+        </article>
+        <article class="work-card">
+          <span class="icon">02</span>
+          <h3>Онлайн-тренажёр</h3>
+          <p>Дидактическая компьютерная игра для проверки и закрепления знаний по цифровым образовательным ресурсам.</p>
+        </article>
+        <article class="work-card">
+          <span class="icon">03</span>
+          <h3>Самодиагностика</h3>
+          <p>Краткий отчёт по оценке профессионально важных качеств и готовности к саморазвитию.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="resources" class="section pale">
+      <div class="section-head">
+        <p class="eyebrow">Раздел 4</p>
+        <h2>Цифровые образовательные ресурсы</h2>
+      </div>
+      <div class="resource-list">
+        <a href="https://www.ispring.ru/ispring-suite" target="_blank" rel="noopener">iSpring Suite — создание интерактивных курсов</a>
+        <a href="https://onlinetestpad.com/ru" target="_blank" rel="noopener">OnlineTestPad — тесты, опросы, диалоговые тренажёры</a>
+        <a href="https://learningapps.org/" target="_blank" rel="noopener">LearningApps — интерактивные упражнения</a>
+        <a href="https://resh.edu.ru/" target="_blank" rel="noopener">Российская электронная школа</a>
+      </div>
+    </section>
+
+    <section class="section interactive">
+      <div class="section-head">
+        <p class="eyebrow">Интерактивный элемент</p>
+        <h2>Выберите роль посетителя</h2>
+      </div>
+      <div class="role-buttons">
+        <button data-role="teacher">Преподаватель</button>
+        <button data-role="student">Студент</button>
+        <button data-role="parent">Родитель</button>
+      </div>
+      <div class="role-result" id="roleResult">Нажмите кнопку, чтобы увидеть, какая информация будет полезна выбранному посетителю сайта.</div>
+    </section>
+
+    <section id="contacts" class="section contacts">
+      <div class="section-head">
+        <p class="eyebrow">Раздел 5</p>
+        <h2>Контакты</h2>
+      </div>
+      <p>Для размещения на реальном сайте можно добавить электронную почту, ссылку на учебное портфолио, страницу с презентациями и ссылку на онлайн-тренажёр.</p>
+      <div class="contact-box">
+        <span>Э.А. Лебедева</span>
+        <span>ППОбд-2402а</span>
+        <span>Будущий педагог начального образования</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026. Персональный сайт студента. Практическое задание 6.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
